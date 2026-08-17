@@ -16,7 +16,7 @@ const Footer = () => {
             </a>
 
             <p>
-              Kondisioner, VRF və chiller sistemləri üzrə
+              Kondisioner, VRF , Çiller və Multi sistemləri üzrə
               peşəkar təmir və texniki xidmət.
             </p>
 

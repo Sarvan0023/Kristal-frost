@@ -36,7 +36,7 @@ const Contact = () => {
             lineHeight: "1.8",
           }}
         >
-          Kondisioner, VRF və chiller sistemləri ilə bağlı
+          Kondisioner, VRF , Çiller və Multi sistemləri ilə bağlı
           xidmət üçün bizimlə əlaqə saxlayın.
         </p>
 
